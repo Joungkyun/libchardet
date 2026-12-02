@@ -12,6 +12,9 @@ Author: JoungKyun.Kim <http://oops.org>
            dnf install libchardet libchardet-devel
            yum install libchardet libchardet-devel
 
+   openSUSE Tumbleweed :
+           zypper install libchardet1 libchardet-devel
+
    Mageia Cauldron :
            urpmi libchardet libchardet-devel
 
